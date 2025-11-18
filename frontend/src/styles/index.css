@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+}
+
+.teleprompter-text {
+  font-family: 'Georgia', serif;
+  line-height: 2;
+}
+
+.script-section {
+  @apply border-l-4 pl-4 mb-4;
+}
+
+.script-section.hook {
+  @apply border-yellow-500 bg-yellow-50;
+}
+
+.script-section.problem {
+  @apply border-red-500 bg-red-50;
+}
+
+.script-section.solution {
+  @apply border-green-500 bg-green-50;
+}
+
+.script-section.cta {
+  @apply border-purple-500 bg-purple-50;
+}
